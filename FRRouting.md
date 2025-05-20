@@ -1,9 +1,10 @@
-🧠 What FRRouting really is
+What FRRouting is ?
+
 At its core, FRRouting (FRR) is a suite of C programs that implement routing protocols. These programs interact with the Linux kernel’s routing table, which is where the actual decisions about packet forwarding are made.
 
 Think of FRR like this:
 
-🛣️ The Linux kernel can drive, but doesn’t know the roads. FRR is the GPS — it tells the kernel which routes to use.
+*The Linux kernel can drive, but doesn’t know the roads. FRR is the GPS — it tells the kernel which routes to use.*
 
 Each protocol (like BGP, OSPF, etc.) runs in its own daemon, and these daemons:
 
